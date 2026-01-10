@@ -1,0 +1,113 @@
+skills,role,job_mentions
+Python,ML Engineer,18953
+SQL,Data Analyst,18905
+Excel,Data Analyst,18905
+Excel,Business Analyst,18804
+SQL,Business Analyst,18804
+SQL,Product Analyst,18723
+Excel,Product Analyst,18723
+Python,Analytics Engineer,18685
+Python,Data Engineer,18683
+Power BI,ML Engineer,7598
+Spark,ML Engineer,7551
+Statistics,Data Analyst,7514
+Machine Learning,ML Engineer,7496
+Tableau,ML Engineer,7479
+Looker,ML Engineer,7478
+Power BI,Business Analyst,7477
+Spark,Product Analyst,7474
+Looker,Data Scientist,7468
+Airflow,ML Engineer,7464
+Machine Learning,Data Analyst,7463
+Machine Learning,Business Analyst,7447
+Statistics,Analytics Engineer,7439
+A/B Testing,Data Engineer,7433
+dbt,Business Analyst,7432
+Snowflake,Analytics Engineer,7432
+Python,Product Analyst,7431
+Python,Business Analyst,7431
+Python,Data Analyst,7426
+Snowflake,Data Analyst,7422
+Spark,Analytics Engineer,7420
+Snowflake,ML Engineer,7419
+dbt,ML Engineer,7416
+A/B Testing,Business Analyst,7414
+Tableau,Data Analyst,7411
+Statistics,ML Engineer,7399
+Statistics,Data Engineer,7396
+A/B Testing,ML Engineer,7395
+Spark,Business Analyst,7392
+A/B Testing,Data Analyst,7391
+AWS,Data Analyst,7389
+Statistics,Product Analyst,7384
+Power BI,Product Analyst,7384
+dbt,BI Developer,7380
+Airflow,Business Analyst,7373
+Excel,Analytics Engineer,7372
+dbt,Data Analyst,7372
+Spark,Data Scientist,7371
+Machine Learning,Data Engineer,7371
+Looker,Business Analyst,7369
+Excel,ML Engineer,7367
+Tableau,Product Analyst,7366
+dbt,Data Scientist,7365
+dbt,Data Engineer,7365
+AWS,Product Analyst,7364
+Looker,Data Engineer,7364
+Excel,Data Engineer,7363
+Tableau,Business Analyst,7361
+Airflow,Data Scientist,7361
+Statistics,BI Developer,7358
+Machine Learning,Analytics Engineer,7355
+Python,Data Scientist,7354
+Spark,Data Engineer,7352
+Spark,Data Analyst,7352
+A/B Testing,Product Analyst,7351
+Airflow,BI Developer,7350
+SQL,ML Engineer,7346
+Tableau,Data Scientist,7340
+Looker,BI Developer,7340
+Snowflake,Data Engineer,7337
+Power BI,Data Scientist,7335
+Python,BI Developer,7335
+Looker,Product Analyst,7334
+Power BI,Data Analyst,7333
+AWS,ML Engineer,7333
+Statistics,Business Analyst,7329
+Machine Learning,Product Analyst,7328
+AWS,Business Analyst,7328
+Machine Learning,BI Developer,7328
+Airflow,Product Analyst,7323
+Snowflake,Business Analyst,7322
+SQL,Analytics Engineer,7321
+Statistics,Data Scientist,7319
+Tableau,BI Developer,7316
+Power BI,Analytics Engineer,7315
+Snowflake,Data Scientist,7312
+Excel,Data Scientist,7308
+Snowflake,BI Developer,7303
+dbt,Product Analyst,7302
+Snowflake,Product Analyst,7297
+A/B Testing,Data Scientist,7297
+A/B Testing,Analytics Engineer,7291
+Spark,BI Developer,7290
+Excel,BI Developer,7289
+Airflow,Data Analyst,7286
+Airflow,Data Engineer,7281
+SQL,Data Engineer,7279
+dbt,Analytics Engineer,7275
+Tableau,Data Engineer,7273
+Tableau,Analytics Engineer,7272
+A/B Testing,BI Developer,7257
+Looker,Analytics Engineer,7256
+Power BI,BI Developer,7254
+Looker,Data Analyst,7247
+Airflow,Analytics Engineer,7244
+AWS,Analytics Engineer,7243
+SQL,Data Scientist,7243
+AWS,Data Scientist,7239
+AWS,Data Engineer,7227
+Power BI,Data Engineer,7223
+SQL,BI Developer,7200
+Machine Learning,Data Scientist,7188
+AWS,BI Developer,7165
